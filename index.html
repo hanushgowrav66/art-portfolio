@@ -1,14 +1,46 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/art-portfolio/g.jpg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Gowrav Art Portfolio</title>
-    <script type="module" crossorigin src="/art-portfolio/assets/index-Df2i2Rvd.js"></script>
-    <link rel="stylesheet" crossorigin href="/art-portfolio/assets/index-GTJIGu1H.css">
-  </head>
-  <body>
-    <div id="root"></div>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gowrav Arts</title>
+<meta name="description" content="Digital art, sketches and paintings by Hanush Gowrav.">
+<link rel="icon" href="https://hanushgowrav66.github.io/images/h.png" type="image/png">
+<link rel="stylesheet" href="gallery.css">
+</head>
+<body>
+<header class="hero">
+  <nav>
+    <a class="brand" href="https://hanushgowrav66.github.io/">HG</a>
+    <span><a href="#gallery">Gallery</a><a href="#about">About</a><a href="https://www.instagram.com/hanush_gowrav/" target="_blank" rel="noopener">Instagram</a></span>
+  </nav>
+  <div>
+    <h1>Gowrav Arts</h1>
+    <p>Colour, line and devotion</p>
+  </div>
+  <a class="down" href="#gallery" aria-label="See the artworks">&darr;</a>
+</header>
+<main>
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <div class="filters" id="filters"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+  <section id="about" class="about">
+    <h2>About</h2>
+    <p>Pencil sketches, watercolour, acrylics, oils and digital work: each piece is my way of telling a story through colour and texture. I especially love painting Indian gods, blending traditional heritage with fine detail.</p>
+    <p><a class="button" href="https://www.instagram.com/hanush_gowrav/" target="_blank" rel="noopener">Follow @hanush_gowrav</a></p>
+    <p class="links"><a href="mailto:hanushggks@gmail.com">hanushggks@gmail.com</a> &middot; <a href="https://hanushgowrav66.github.io/">Back to portfolio</a></p>
+  </section>
+</main>
+<footer>&copy; Hanush Gowrav</footer>
+<dialog id="view" aria-label="Artwork">
+  <button type="button" data-step="0" aria-label="Close">&times;</button>
+  <button type="button" data-step="-1" aria-label="Previous artwork">&#8249;</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+  <button type="button" data-step="1" aria-label="Next artwork">&#8250;</button>
+</dialog>
+<script src="artworks.js"></script>
+<script src="gallery.js"></script>
+</body>
 </html>
